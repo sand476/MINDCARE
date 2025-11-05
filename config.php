@@ -53,7 +53,7 @@ foreach ($directories as $dir) {
 // Function to handle errors
 function handleError($error) {
     error_log($error);
-    return "An error occurred. Please try again later.";
+    return "An error occurred. Now Please try again later.";
 }
 
 // Function to get absolute path
